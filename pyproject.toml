@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68.0"]
+requires = ["setuptools>=77.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,10 +8,11 @@ version = "2.9.2"
 description = "Novelpia scraper & EPUB converter — API-based novel downloader"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Proprietary" }
+license = "LicenseRef-Proprietary"
 authors = [
     { name = "Bayu Erich" },
 ]
+urls = { Homepage = "https://github.com/mbayue/pia-scrap", Repository = "https://github.com/mbayue/pia-scrap", Issues = "https://github.com/mbayue/pia-scrap/issues", Releases = "https://github.com/mbayue/pia-scrap/releases" }
 keywords = ["novelpia", "scraper", "epub", "web-novel"]
 classifiers = [
     "Programming Language :: Python :: 3",

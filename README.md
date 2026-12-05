@@ -55,7 +55,22 @@ Create EPUB or TXT output from Novelpia novels using Novelpia's API. Given one o
 * Web dashboard (optional): `fastapi`, `uvicorn`
 * Desktop GUI (optional): `Gooey`
 
-## Setup & Installation
+## Install
+
+End users can install the published package from PyPI (Python 3.10+):
+
+```bash
+pipx install pia-scrap          # CLI only (isolated, recommended)
+pip install pia-scrap           # CLI only, inside a virtual environment
+pip install "pia-scrap[web]"    # with the web dashboard
+pip install "pia-scrap[gui]"    # with the desktop GUI
+```
+
+This registers the **`pia`** command.
+
+---
+
+## Development setup
 
 1. **Create a virtual environment `.venv`**:
    ```bash
